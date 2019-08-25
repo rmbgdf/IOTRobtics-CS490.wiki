@@ -10,7 +10,7 @@ Approaches/Methods:First, we downloaded the source code given and expanded upon 
 
 Workflow: When we started, we forgot to add one of out wires, resulting in our program running too soon. When we figured that out, it was mostly smooth sailing other than some technical errors. We swapped the design given to the traffic light and went about the rest
 
-circuit diagram:![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP1/documentation/20190823_130658%5B2240%5D.jpg?raw=true)
+circuit diagram: ![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP1/documentation/20190823_130653%5B2241%5D.jpg?raw=true)
 
 Paramaters: Added a toggle command, added an extra step to the lighting and changed the ordering that it happens in
 Evaluation and discussion: We had the issue of the phantom button for a bit. Before we realized what was happening we were confused. After we got it solved though, all we had were some minor code issues. Due mostly because we tried to find a way to make the code stop too
