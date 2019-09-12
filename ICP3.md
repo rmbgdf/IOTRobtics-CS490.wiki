@@ -31,26 +31,24 @@ Workflow
 We split our group into 3, one worked on completing the code, and then the other 2 worked on connected different sensors (half and half). We then came back together at the end and put our results together.
 
 Circuit Diagram
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP3/Documentation/Capture1.png?raw=true)
 
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP3/Documentation/Capture2.jpg?raw=true)
 
-
-
-
-
-
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP3/Documentation/Capture3.jpg?raw=true)
 
 Evaluation and Conclusion
 Below you will find images of our set up and the video link to our ICP, which shows our final results.
 
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP3/Documentation/image1.jpeg?raw=true)
 
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP3/Documentation/image2.jpeg?raw=true)
 
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP3/Documentation/image3.jpeg?raw=true)
 
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP3/Documentation/image4.jpeg?raw=true)
 
-
-
-
-
-ICP 3 Video
+[video](https://vimeo.com/358702949)
 
 We didn't manage to complete the whole ICP. We ran into the same issues as last time, which is connecting the WiFi to the WiFi hotspot from our phones. We did not manage to test out our setup on a home WiFi network this time due work constraints. We did manage to connect all of the components to the Arduino and show the results on the LCD. With the exception of the Barometer (because the sensor was broken, and there was only one working sensor in class) and the UV sensor (time constraints of the class). All im not the happiest with our results, as the road blocks which we spent the most time on was the WiFi and connecting to the ThingSpeakServer, like the majority of the class. I think if we continue to use the Wifi Sensor we need to find out why it is unable to connect to various WiFi hotspots in the class so that we don't end up spending hours troubleshooting something which may infact not be possible to do.
 
