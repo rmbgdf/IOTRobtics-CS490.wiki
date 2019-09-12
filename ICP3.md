@@ -1,16 +1,28 @@
 Teammate 1: Tonderai Kambarami
+
 Teammate 2: Luis Guillermo Usseglio-Carbajal
+
 Teammate 3: Reed Bader
 
 Introduction
+
 For this ICP we connected various different sensors to the Arduino with the help of a breadboard, and displayed their results to the LCD screen (also connected to the Arduino). The final goal being to push all the results to the ThingSpeak API.
 
 Approaches and Method
+
 Part 1
-Assemble the following sensor according to schematics given in the lecture presentation slides: •Temperature sensor Module •Barometer Module •Light sensor module •UV sensor module •Dust sensor module separately •Display results in IDE monitor
+Assemble the following sensor according to schematics given in the lecture presentation slides:
+* Temperature sensor Module 
+* Barometer Module 
+* Light sensor module 
+* UV sensor module
+* Dust sensor module separately 
+* Display results in IDE monitor
 
 Part 2
-•Connect LCD with each component and display results •Connect WIFI with each module •Transmit the results for individual modules to ThingSpeakServer separately
+* Connect LCD with each component and display results 
+* Connect WIFI with each module 
+* Transmit the results for individual modules to ThingSpeakServer separately
 
 Part 3
 Integrate all of the modules together and the complete circuit should be able to transmit the data to ThingSpeak for visualization.
