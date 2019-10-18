@@ -20,11 +20,17 @@ None.
 6)Parameters.-
 None.
 
+
 7)Evaluation.-
 A photo of our code can be found below.
 ![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP6/Document/SourceCode.png?raw=true)
 
-
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP6/Document/Image1.png?raw=true)
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP6/Document/Image2.png?raw=true)
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP6/Document/Image3.png?raw=true)
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP6/Document/Image4.png?raw=true)
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP6/Document/Image5.png?raw=true)
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP6/Document/Image6.png?raw=true)
 
 Images of our set up and how we connected the Arduino board and the breadboard with the resistors and switcher can be found below.
 ![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/ICP6/Document/image1.jpeg?raw=true)
