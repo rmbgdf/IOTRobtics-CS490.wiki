@@ -22,18 +22,6 @@ For this ICP, we work some part of the assignment in class, and the rest at home
 
 [Source code. ](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP1/MC%20ICP1%20source.txt)
 
-5)Circuit Diagram.-
-
-None
-
-6)Parameters.-
-
-None.
-
-7)Evaluation.-
-
-A photo of our code can be found below.
-
 ![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP1/PICS!/Rasp1.jpg)
 
 ![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP1/PICS!/Rasp2.jpg)
@@ -46,6 +34,24 @@ A photo of our code can be found below.
 
 ![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP1/PICS!/Rasp6.jpg)
 
+5)Circuit Diagram.-
+
+None
+
+6)Parameters.-
+
+None.
+
+7)Evaluation.-
+
+A photo of our code can be found below.
+
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP1/PICS!/test1.png?raw=true)
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP1/PICS!/test2.png?raw=true)
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP1/PICS!/test3.png?raw=true)
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP1/PICS!/test4.png?raw=true)
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP1/PICS!/test5.png?raw=true)
+![](https://github.com/rmbgdf/IOTRobtics-CS490/blob/master/MC%20ICP1/PICS!/test6.png?raw=true)
 
 Project Video:
 
